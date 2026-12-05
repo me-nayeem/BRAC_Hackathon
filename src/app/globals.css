@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&family=Caveat:wght@500;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { background: #F7F5F0; color: #12263A; -webkit-font-smoothing: antialiased; }
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-bright focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-accent text-white hover:bg-accent-deep; }
+  .btn-dark { @apply btn bg-ink text-paper hover:bg-ink-2; }
+  .btn-ghost { @apply btn border border-paper-line bg-white text-ink hover:border-ink; }
+  .card { @apply rounded-2xl border border-paper-line bg-white; }
+  .eyebrow { @apply font-display text-xs font-semibold uppercase tracking-[0.12em] text-accent; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
